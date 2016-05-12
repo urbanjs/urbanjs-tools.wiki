@@ -1,6 +1,6 @@
 ## Command line interface
 
-### Prerequisites
+### Prerequisite
 You need to install urbanjs-tools **globally**:
 
 ```
