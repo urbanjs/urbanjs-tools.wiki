@@ -49,7 +49,7 @@ After the initialize method call the enabled tasks are available on your gulp in
 Presets and tasks are simple gulp tasks. The preset abstraction helps you to improve the configuration level. You can overwrite/replace any of the tasks or presets in your project as you want.
 
 ### Defaults
-All of the `tasks` have a configuration object which can be used to slightly modify the behaviour. Defaults are configured based on these recommendations:
+All of the `tasks` have a configuration object which can be used to modify the behaviour. Defaults are configured based on these recommendations:
 - source files are expected to be find in the `/src` folder
 - `babel` uses the `stage-0` preset (next-gen JS)
 - [airbnb](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb) guidelines (eslint & jscs)
