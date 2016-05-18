@@ -47,4 +47,4 @@ excluded from the repository & from the published package by default
 excluded from the repository by defaults
 
 ### Dependency preinstallation
-See [this](https://github.com/urbanjs/tools/wiki) section for further information.
+See [this](https://github.com/urbanjs/tools/wiki/3.6---How-to-preinstall-dependencies) section for further information.
