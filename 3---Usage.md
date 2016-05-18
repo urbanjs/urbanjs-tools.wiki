@@ -56,13 +56,13 @@ All of the `tasks` have a configuration object which can be used to modify the b
 
 You don't need to bother to configure the tasks at all unless you would like to change any of the conditions above.
 
-Please check [this](https://github.com/urbanjs/tools/wiki) section for further information and the [api documentation](http://urbanjs.github.io/tools/module-main.html) for available configuration of the tasks.
+Please check [this](https://github.com/urbanjs/tools/wiki/3.3-How-to-configure-tasks) section for further information and the [api documentation](http://urbanjs.github.io/tools/module-main.html) for available configuration of the tasks.
 
 ### Globals
 There are common settings that are used by multiple tasks, these are called `globals` in `urbanjs-tools`. The following global settings are available:
 - `babel`
 - `sourceFiles`
-- `allowLinking` - whether to allow to link global npm package, see [this](https://github.com/urbanjs/tools/wiki) for further information
+- `allowLinking` - whether to allow to link global npm package, see [this](https://github.com/urbanjs/tools/wiki/3.6---How-to-preinstall-dependencies) for further information
 
 You can change these settings in your `gulpfile.js`:
 
@@ -75,4 +75,4 @@ tools.setGlobalConfiguration({
 });
 ```
 
-Please check [this](https://github.com/urbanjs/tools/wiki) section for further information.
+Please check [this](https://github.com/urbanjs/tools/wiki/3.4-How-to-use-globals) section for further information.
