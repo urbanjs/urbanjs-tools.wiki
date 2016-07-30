@@ -30,7 +30,7 @@ This command creates the project template under the `project-name` folder.
 - **gulpfile.json**
     enables the  gulp tasks
 - **package.json**
-    defines scripts for [development phases](https://github.com/urbanjs/tools/wiki/3---Usage#available-presets) (```pre-commit```, ```pre-release```, ```start```, ```test```), registers necessary production & development dependencies
+    defines scripts for [development phases](https://github.com/urbanjs/urbanjs-tools/wiki/3---Usage#available-presets) (```pre-commit```, ```pre-release```, ```start```, ```test```), registers necessary production & development dependencies
 - **README.md**
     placeholder for documentation
 - **/src**
@@ -47,4 +47,4 @@ excluded from the repository & from the published package by default
 excluded from the repository by defaults
 
 ### Dependency preinstallation
-See [this](https://github.com/urbanjs/tools/wiki/3.6---How-to-preinstall-dependencies) section for further information.
+See [this](https://github.com/urbanjs/urbanjs-tools/wiki/3.6---How-to-preinstall-dependencies) section for further information.
