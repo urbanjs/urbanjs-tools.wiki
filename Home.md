@@ -10,7 +10,7 @@
     - Generates `sourcemap file` during the transpilation
     - Generates [declaration file](https://www.typescriptlang.org/docs/handbook/writing-declaration-files.html) from `typescript`
     - Transpiles `typescript` to ES5 even if async-await pattern is used
-- Ensures that [common configuration](https://github.com/urbanjs/urbnajs-tools/wiki/3---Usage#globals) will be in sync between the tasks
+- Ensures that [common configuration](https://github.com/urbanjs/urbanjs-tools/wiki/3---Usage#globals) will be in sync between the tasks
 
 ### Prevents security vulnerabilities
 - Checks for outdated packages
