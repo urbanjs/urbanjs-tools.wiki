@@ -45,7 +45,7 @@ After the initialize method call the enabled tasks are available on your gulp in
 - `dist` (`webpack`, `babel`)
 - `doc` (`jsdoc`)
 - `changelog`: (`conventional-changelog`)
-- `test` (`jest`)
+- `test` (`mocha`)
 - `analyse` (`eslint`, `check-dependencies`, `check-file-names`, `nsp`, `retire`, `tslint`)
 - `pre-commit` (`analyse`, `test`)
 - `pre-release` (`pre-commit`, `doc`, `dist`, `changelog`)
