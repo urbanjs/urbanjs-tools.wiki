@@ -26,7 +26,7 @@ All you need to do is using `urbanjs tools`.
 - **highly customizable**
     I really like the idea of [StandardJS](http://standardjs.com/) but I don't think that we can agree on using one standard in JS which rules everything. `Urbanjs tools` prefers the most used packages and guidelines though you can configure the tasks as you want.
 - **ease of use**
-    It’s is easy to start using `urbanjs-tools` because there are predefined configurations. Register the tasks you need and you're good to go.
+    It is easy to start using `urbanjs-tools` with its predefined configurations. Register the tasks you need and you're good to go.
 
 ### Presentation
 See also [the presentation](https://docs.google.com/presentation/d/1JpW3bumHuTf6jULMr_yuLRSDEm-OgbnWitcMvsfYx5o/edit?usp=sharing) about the urbanjs stack.
