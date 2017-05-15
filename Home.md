@@ -18,7 +18,7 @@
 
 ### Analyzes your code
 - Introduces standard code style checkers with the most popular configuration
-    - [eslint](http://eslint.org/) & [jscs](http://jscs.info/) with [airbnb](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb) configuration
+    - [eslint](http://eslint.org/) with [airbnb](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb) configuration
     - [tslint](https://palantir.github.io/tslint/) with [microsoft](https://github.com/Microsoft/tslint-microsoft-contrib) recommendation
 - Validates file names
     - `param-case` by default
